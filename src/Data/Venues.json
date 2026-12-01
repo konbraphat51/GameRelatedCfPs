@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-12-01",
   "venues": [
     {
       "nameJa": null,
@@ -499,23 +499,35 @@
       "gameScope": "whole",
       "trackName": null,
       "fields": ["game-studies", "social-science"],
-      "url": "https://ceegs.fsv.cuni.cz/",
-      "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": "Usually autumn (late Sep-Oct/Nov)",
-      "location": null,
+      "url": "https://ceegs.fsv.cuni.cz/ceegs2027/",
+      "cfpUrl": "https://ceegs.fsv.cuni.cz/ceegs2027/",
+      "eventStart": "2027-09-30",
+      "eventEnd": "2027-10-02",
+      "eventDateText": "30 September - 2 October 2027",
+      "location": "Prague, Czechia",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "2026 (Warsaw, 20-22 Nov 2026): abstracts due 2026-02-14 (apparently extended to 2026-02-23); notification 2026-04-30.",
-      "pastPatternJa": "2026年版（ワルシャワ, 2026-11-20〜22）: アブストラクト締切 2026-02-14（2026-02-23に延長とみられる）、通知 2026-04-30。",
-      "notesEn": "Annual conference. A call for CEEGS 2027 hosts closed 2026-05-01; no 2027 host announced yet.",
-      "notesJa": "毎年開催。CEEGS 2027開催校の公募は2026-05-01締切、開催校は未発表。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts",
+          "date": "2027-01-15",
+          "note": null
+        },
+        {
+          "label": "Workshop proposals",
+          "date": "2027-04-23",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Theme: Pasts and futures of video games. Abstracts ~500 words, double-blind; submission link opens in January 2027. On-site only.",
+      "notesJa": "テーマ: Pasts and futures of video games。約500語のアブストラクト、ダブルブラインド査読。投稿リンクは2027年1月に開設。現地参加のみ。",
       "sources": [
         "https://ceegs.fsv.cuni.cz/",
         "https://ceegs.fsv.cuni.cz/call-for-hosts/",
-        "https://ceegs.fsv.cuni.cz/ceegs-2026/"
+        "https://ceegs.fsv.cuni.cz/ceegs-2026/",
+        "https://ceegs.fsv.cuni.cz/ceegs2027/"
       ]
     },
     {
@@ -530,19 +542,29 @@
       "trackName": null,
       "fields": ["game-studies", "social-science"],
       "url": "https://gamestudies.ca/",
-      "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": "Usually June",
-      "location": null,
+      "cfpUrl": "https://gamestudies.ca/conference/",
+      "eventStart": "2027-06-17",
+      "eventEnd": "2027-06-20",
+      "eventDateText": "17-20 June 2027 (hybrid)",
+      "location": "Edmonton, Canada (University of Alberta)",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "2026 (Concordia Univ., Montreal, 11-14 Jun 2026): submissions due 2026-01-14 (portal opened 2025-11-15).",
-      "pastPatternJa": "2026年版（コンコルディア大学, モントリオール, 2026-06-11〜14）: 投稿締切 2026-01-14（2025-11-15受付開始）。",
-      "notesEn": "Annual. No 2027 announcement as of 2026-10-19.",
-      "notesJa": "毎年開催。2026-10-19時点で2027年の告知なし。",
-      "sources": ["https://gamestudies.ca/", "https://gamestudies.ca/cgsa-acej-2026/"]
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Proposals (papers, panels, workshops)",
+          "date": "2026-12-21",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Theme: Movements. Hybrid event; submission portal opened 2026-11-16.",
+      "notesJa": "テーマ: Movements。ハイブリッド開催。投稿ポータルは2026-11-16開設。",
+      "sources": [
+        "https://gamestudies.ca/",
+        "https://gamestudies.ca/cgsa-acej-2026/",
+        "https://gamestudies.ca/conference/"
+      ]
     },
     {
       "id": "chi-play-2027",
@@ -985,14 +1007,14 @@
       "deadlines": [
         {
           "label": "Submission",
-          "date": "2026-10-30",
+          "date": "2027-01-29",
           "note": null
         }
       ],
       "pastPatternEn": null,
       "pastPatternJa": null,
       "notesEn": "Springer Nature Discover-series topical collection, gold OA with APC (journal JIF 1.5, 2025). It especially invites tabletop-game work, but digital games are welcome too.",
-      "notesJa": "社会的善のためのゲーム（特にボードゲーム）のコレクション。締切は2026/10/30。OA。",
+      "notesJa": "社会的善のためのゲーム（特にボードゲーム）のコレクション。締切は2027/01/29（延長）。OA。",
       "sources": ["https://link.springer.com/collections/jfhdfagdgh"]
     },
     {
@@ -1246,8 +1268,8 @@
       "deadlines": [
         {
           "label": "Paper submission",
-          "date": "2026-11-01",
-          "note": "applies to all EvoStar conferences, including the games special session"
+          "date": "2026-11-16",
+          "note": "extended from 2026-11-01; applies to all EvoStar conferences, including the games special session"
         },
         {
           "label": "Late-breaking abstracts",
@@ -1953,16 +1975,26 @@
       "eventDateText": null,
       "location": null,
       "rollingSubmission": false,
-      "cfpPublished": false,
+      "cfpPublished": true,
       "deadlines": [
         {
           "label": "Special issue 2027: Bedroom Journalists? Zines and Early Player Cultures (full texts)",
           "date": "2026-12-15",
           "note": "Only for authors whose abstracts were accepted (abstracts closed 1 Jun 2026). Guest editors: Arno Görgen, Aurelia Brandenburg. Publication summer 2027."
+        },
+        {
+          "label": "Regular issue Winter 2027 (peer-reviewed articles)",
+          "date": "2027-06-15",
+          "note": null
+        },
+        {
+          "label": "Regular issue Winter 2027 (reviews, interviews, reports)",
+          "date": "2027-09-15",
+          "note": null
         }
       ],
-      "pastPatternEn": "One regular and one special issue per year. Regular-issue call: peer-reviewed articles due mid-June (15 Jun 2026 for the Winter 2026 issue). Special-issue abstracts due around June of the previous year.",
-      "pastPatternJa": "年に通常号1冊・特集号1冊。通常号は6月中旬締切（2026年冬号は6月15日）。特集号のアブストは前年6月頃が締切。",
+      "pastPatternEn": null,
+      "pastPatternJa": null,
       "notesEn": "Open access journal on video games and religion/culture.",
       "notesJa": "ゲームと宗教・文化を扱うOA誌。2027年特集号の本稿締切（2026年12月15日）はアブスト採択者のみ。",
       "sources": ["https://journals.suub.uni-bremen.de/index.php/gamevironments/openquests"]
@@ -2025,8 +2057,8 @@
       "fields": ["game-studies", "education", "health", "analog", "engineering"],
       "url": "https://www.gameamusementsociety.org/",
       "cfpUrl": null,
-      "eventStart": "2027-03-13",
-      "eventEnd": "2027-03-14",
+      "eventStart": "2027-03-20",
+      "eventEnd": "2027-03-21",
       "eventDateText": null,
       "location": "Kagawa University, Saiwai-cho Campus, Takamatsu, Kagawa, Japan",
       "rollingSubmission": false,
@@ -2034,8 +2066,8 @@
       "deadlines": [],
       "pastPatternEn": "24th convention 2026-02-28 to 03-01 (Kyushu Joho Univ., Dazaifu); 23rd 2025-03-08/09. Presentation deadlines not shown on the archived pages. Game competition entries due ~end of January.",
       "pastPatternJa": "第24回 2026-02-28〜03-01（九州情報大学太宰府）、第23回 2025-03-08/09。発表締切は過去ページに記載なし。ゲーム作品コンペ締切は例年1月末頃。",
-      "notesEn": "Dates/venue from the society's FY2026 annual schedule.",
-      "notesJa": "学会トップの年間スケジュール（令和8年度）より。",
+      "notesEn": "Dates/venue from the society's schedule. Dates moved from 13-14 March to 20-21 March 2027. Game competition entries due 2027-01-31.",
+      "notesJa": "学会トップのスケジュールより。日程は3/13-14から3/20-21に変更。ゲームコンペ締切は2027-01-31。",
       "sources": [
         "https://www.gameamusementsociety.org/",
         "https://www.gameamusementsociety.org/html/NationalConvention_24.html"
@@ -2265,19 +2297,29 @@
       "trackName": null,
       "fields": ["graphics", "engineering"],
       "url": "https://i3dsymposium.org/2027/",
-      "cfpUrl": null,
+      "cfpUrl": "https://i3dsymposium.org/2027/cfp.html",
       "eventStart": null,
       "eventEnd": null,
-      "eventDateText": null,
+      "eventDateText": "May 2027 (TBC)",
       "location": null,
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "2026: papers due 2026-01-09, posters/demos due 2026-03-27; symposium 2026-05-13 to 05-15 at Lucasfilm, San Francisco",
-      "pastPatternJa": "2026年版: 論文締切 2026-01-09、ポスター/デモ締切 2026-03-27。会期 2026-05-13〜05-15 (サンフランシスコ、Lucasfilm)",
-      "notesEn": "Annual series. As of 2026-11-10, i3dsymposium.org/2027/ exists but all dates (deadlines, symposium) are TBD and no CfP is published. Papers are published in PACMCGIT.",
-      "notesJa": "毎年開催。2026-11-10時点でi3dsymposium.org/2027/は公開されているが、締切・会期ともにすべて未定(TBD)でCfPは未発表。論文はPACMCGITに掲載。",
-      "sources": ["https://i3dsymposium.org/2026/", "https://i3dsymposium.org/2027/"]
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Papers",
+          "date": "2027-02-04",
+          "note": "AoE"
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Papers published in PACMCGIT; poster submissions to open later. Dates/venue of symposium still TBC.",
+      "notesJa": "論文はPACMCGITに掲載。ポスター募集は後日開始。会期・会場は未確定(TBC)。",
+      "sources": [
+        "https://i3dsymposium.org/2026/",
+        "https://i3dsymposium.org/2027/",
+        "https://i3dsymposium.org/2027/cfp.html"
+      ]
     },
     {
       "id": "ica-2027-game-studies",
@@ -3217,12 +3259,18 @@
       "eventDateText": null,
       "location": null,
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "General submissions are paused and the portal reopens at the end of 2026. Usual issue deadlines: Issue 1 on 31 Aug, Issue 2 on 31 Dec, Issue 3 on 30 Apr. No special-issue calls are open now.",
-      "pastPatternJa": "一般投稿は停止中で、2026年末に再開予定。通常の締切は第1号8月31日、第2号12月31日、第3号4月30日。特集号の募集は現在ない。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special Issue ‘Motherplay’",
+          "date": "2026-12-31",
+          "note": "Articles, essays and book reviews on motherhood and play; issue published Summer 2027."
+        }
+      ],
+      "pastPatternEn": "General submissions are paused and the portal reopens at the end of 2026. Usual issue deadlines: Issue 1 on 31 Aug, Issue 2 on 31 Dec, Issue 3 on 30 Apr.",
+      "pastPatternJa": "一般投稿は停止中で、2026年末に再開予定。通常の締切は第1号8月31日、第2号12月31日、第3号4月30日。",
       "notesEn": "Indexed in Scopus and ESCI. Three issues per year.",
-      "notesJa": "Scopus・ESCI収録。年3号。",
+      "notesJa": "Scopus・ESCI収録。年3号。特集号「Motherplay」（母親業と遊び）を募集中、締切2026年12月31日、2027年夏刊行。",
       "sources": ["https://www.intellectbooks.com/journal-of-gaming-virtual-worlds"]
     },
     {
@@ -3829,14 +3877,14 @@
       "deadlines": [
         {
           "label": "Open Call for Papers 2026 (regular issue, published 2027)",
-          "date": "2026-12-04",
-          "note": "Full paper submissions; selected manuscripts appear in the 2027 issue."
+          "date": "2026-11-27",
+          "note": "Announced deadline was 2026-12-04, but the journal stopped accepting submissions on 2026-11-27."
         }
       ],
       "pastPatternEn": "Annual open call announced Aug–Sep. Earlier years ran rolling submissions.",
       "pastPatternJa": "毎年8〜9月に公募を告知。以前は随時投稿の時期もあった。",
       "notesEn": "Open access game studies journal for students and early-career researchers.",
-      "notesJa": "学生・若手研究者向けのOAゲーム研究誌。締切は2026年12月4日。",
+      "notesJa": "学生・若手研究者向けのOAゲーム研究誌。2026年公募は締切12月4日の予定だったが、2026年11月27日に受付を停止。",
       "sources": [
         "https://press-start.gla.ac.uk/index.php/press-start/announcement",
         "https://press-start.gla.ac.uk/press-start/announcement/view/38"
@@ -4148,6 +4196,38 @@
         "https://todigra.org/index.php/todigra/about/submissions",
         "https://todigra.org/index.php/todigra/issue/archive"
       ]
+    },
+    {
+      "id": "vesc-2027",
+      "acronym": "VESC 2027",
+      "nameEn": "VESC 2027: Navigating the World Through Games (UNCG Game Studies Conference)",
+      "nameJa": null,
+      "organizer": "UNC Greensboro, Videogaming and Esports Studies program",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies"],
+      "url": "https://call-for-papers.sas.upenn.edu/node/107270",
+      "cfpUrl": "https://call-for-papers.sas.upenn.edu/node/107270",
+      "eventStart": "2027-04-02",
+      "eventEnd": "2027-04-03",
+      "eventDateText": null,
+      "location": "Greensboro, USA",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Proposal submission",
+          "date": "2026-10-25",
+          "note": "Abstract review window Sep 28 - Oct 5"
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Third annual UNCG game studies conference; proposals closed.",
+      "notesJa": "UNCGゲームスタディーズ会議の第3回。募集は終了。",
+      "sources": ["https://call-for-papers.sas.upenn.edu/node/107270"]
     },
     {
       "id": "vgc-2027",
