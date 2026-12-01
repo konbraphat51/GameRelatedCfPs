@@ -5,9 +5,9 @@
     "checkedAt": "2026-11-10"
   },
   "http://www.kcgs.or.kr/": {
-    "hash": "1e3721397296b4a7",
+    "hash": "386fe69876920e77",
     "lineCount": 19,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://2027.hci.international/submissions.html": {
     "hash": "aa0c375702bb275a",
@@ -20,14 +20,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://amcis2027.aisconferences.org/track-descriptions/": {
-    "hash": "029a7001f6462b12",
-    "lineCount": 76,
-    "checkedAt": "2026-11-10"
+    "hash": "e3b0c44298fc1c14",
+    "lineCount": 0,
+    "checkedAt": "2026-12-01"
   },
   "https://analoggamestudies.org/submission-guidelines/": {
-    "hash": "463b585796b07855",
-    "lineCount": 59,
-    "checkedAt": "2026-11-10"
+    "hash": "3b6c176d2b0230cb",
+    "lineCount": 39,
+    "checkedAt": "2026-12-01"
   },
   "https://aniwow.cuc.edu.cn/en_aniwow/2025/0908/c13939a261265/page.htm": {
     "hash": "f2714486f67f4d4f",
@@ -35,9 +35,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://apsce.net/": {
-    "hash": "7c260866c1f7ce0e",
-    "lineCount": 19,
-    "checkedAt": "2026-11-10"
+    "hash": "4e09df58adf4da2a",
+    "lineCount": 18,
+    "checkedAt": "2026-12-01"
   },
   "https://ardin.online/conferences/icids-interactive-storytelling/": {
     "hash": "7be86cfa680cbf54",
@@ -55,19 +55,29 @@
     "checkedAt": "2026-11-10"
   },
   "https://bmcmededuc.biomedcentral.com/collections/fdccffagib": {
-    "hash": "ef8ea29f5e342427",
-    "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "hash": "f222391ae363119f",
+    "lineCount": 20,
+    "checkedAt": "2026-12-01"
   },
   "https://boardgamestudies.site/wp-content/uploads/2026/09/BGSC29-CfP.pdf": {
     "hash": "4aa8d27337e0989e",
     "lineCount": 1,
     "checkedAt": "2026-11-10"
   },
+  "https://call-for-papers.sas.upenn.edu/node/107270": {
+    "hash": "7c7fb2b3f8314f20",
+    "lineCount": 15,
+    "checkedAt": "2026-12-01"
+  },
   "https://ceegs.fsv.cuni.cz/": {
-    "hash": "9084ea6781893e2f",
-    "lineCount": 19,
-    "checkedAt": "2026-11-10"
+    "hash": "fa7311cdac0bbbb3",
+    "lineCount": 21,
+    "checkedAt": "2026-12-01"
+  },
+  "https://ceegs.fsv.cuni.cz/ceegs2027/": {
+    "hash": "3dbfa640a0a43681",
+    "lineCount": 18,
+    "checkedAt": "2026-12-01"
   },
   "https://cog2027.u-aizu.ac.jp/#submit": {
     "hash": "eec82d9334ed5ce3",
@@ -90,9 +100,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://digra.org/call-for-papers-gachacon-2027-otome-games/": {
-    "hash": "8501254c4374922c",
-    "lineCount": 15,
-    "checkedAt": "2026-11-10"
+    "hash": "e343beaba587142c",
+    "lineCount": 17,
+    "checkedAt": "2026-12-01"
   },
   "https://digra.org/conferences/": {
     "hash": "5c1e2b87c3ca65d2",
@@ -152,7 +162,12 @@
   "https://gamestudies.ca/": {
     "hash": "57e59b59dd541a87",
     "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
+  },
+  "https://gamestudies.ca/conference/": {
+    "hash": "e8546a99112ce1b4",
+    "lineCount": 25,
+    "checkedAt": "2026-12-01"
   },
   "https://gamifinconference.com/call-for-papers/": {
     "hash": "d1115bf59a9577a6",
@@ -170,9 +185,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://i3dsymposium.org/2027/": {
-    "hash": "6e1351217d929f0d",
-    "lineCount": 15,
-    "checkedAt": "2026-11-10"
+    "hash": "121a082437a0e445",
+    "lineCount": 16,
+    "checkedAt": "2026-12-01"
+  },
+  "https://i3dsymposium.org/2027/cfp.html": {
+    "hash": "9fb8dc9bef374fdc",
+    "lineCount": 29,
+    "checkedAt": "2026-12-01"
   },
   "https://icce.org/2027/call-for-papers-2/": {
     "hash": "012c948934b00961",
@@ -240,9 +260,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://journals.suub.uni-bremen.de/index.php/gamevironments/openquests": {
-    "hash": "012640df37143f46",
-    "lineCount": 18,
-    "checkedAt": "2026-11-10"
+    "hash": "cb9aa0e41c74e700",
+    "lineCount": 17,
+    "checkedAt": "2026-12-01"
   },
   "https://journals.uu.se/IJRP/CFP": {
     "hash": "f0c63e80679a6900",
@@ -250,19 +270,19 @@
     "checkedAt": "2026-11-10"
   },
   "https://link.springer.com/collections/gaibjciidc": {
-    "hash": "ef8ea29f5e342427",
-    "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "hash": "37d92f406541e833",
+    "lineCount": 12,
+    "checkedAt": "2026-12-01"
   },
   "https://link.springer.com/collections/ijhbadafij": {
-    "hash": "ef8ea29f5e342427",
-    "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "hash": "a87cdc54d19fdc9a",
+    "lineCount": 13,
+    "checkedAt": "2026-12-01"
   },
   "https://link.springer.com/collections/jfhdfagdgh": {
-    "hash": "ef8ea29f5e342427",
-    "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "hash": "d26e02473c8ecea9",
+    "lineCount": 12,
+    "checkedAt": "2026-12-01"
   },
   "https://lists.aoir.org/archives/list/air-l@lists.aoir.org/thread/DVIIBBJEDQUY2V7JKJ53QKSGHMDBBKUY/": {
     "hash": "2bd375e59a14bb74",
@@ -295,9 +315,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://press-start.gla.ac.uk/press-start/announcement/view/38": {
-    "hash": "5a6caeb55e36a2f3",
-    "lineCount": 6,
-    "checkedAt": "2026-11-10"
+    "hash": "8999b47b4f46d770",
+    "lineCount": 8,
+    "checkedAt": "2026-12-01"
   },
   "https://reference-global.com/journal/BGS": {
     "hash": "e20ceade24fe84fd",
@@ -325,9 +345,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://sites.google.com/view/aiide2026/": {
-    "hash": "d9064fc32e17269d",
-    "lineCount": 11,
-    "checkedAt": "2026-11-10"
+    "hash": "027295a917db1a5d",
+    "lineCount": 14,
+    "checkedAt": "2026-12-01"
   },
   "https://sites.google.com/view/replaying-japan-2026/home": {
     "hash": "9fa08ce4bcb1f359",
@@ -340,9 +360,9 @@
     "checkedAt": "2026-11-10"
   },
   "https://tc.computer.org/tclt/icalt-2027/": {
-    "hash": "7ecc08c440f75963",
-    "lineCount": 126,
-    "checkedAt": "2026-11-10"
+    "hash": "8c54aa20d0a8ee67",
+    "lineCount": 125,
+    "checkedAt": "2026-12-01"
   },
   "https://think.taylorandfrancis.com/special_issues/towards-more-professionalized-and-sustainable-esports-practices/": {
     "hash": "9b323bbac5a30abe",
@@ -360,14 +380,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://videogamecultures.org/": {
-    "hash": "a8ab40c6c8aedbe6",
-    "lineCount": 63,
-    "checkedAt": "2026-11-10"
+    "hash": "e8a533174c57829d",
+    "lineCount": 65,
+    "checkedAt": "2026-12-01"
   },
   "https://videojogos2026.ulusofona.pt/": {
-    "hash": "d6924623df1ef19c",
-    "lineCount": 20,
-    "checkedAt": "2026-11-10"
+    "hash": "c579bac518af3353",
+    "lineCount": 21,
+    "checkedAt": "2026-12-01"
   },
   "https://www.academic-conferences.org/conferences/ecgbl/ecgbl-call-for-papers/": {
     "hash": "d0754fe95dcd8cf2",
@@ -390,14 +410,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://www.eurosis.org/cms/?q=taxonomy%2Fterm%2F257": {
-    "hash": "656ae050f602a8e5",
-    "lineCount": 63,
-    "checkedAt": "2026-11-10"
+    "hash": "2f0f4dfd6ecd1bd9",
+    "lineCount": 62,
+    "checkedAt": "2026-12-01"
   },
   "https://www.evostar.org/2027/evoapps/scag/": {
-    "hash": "b630f5a6938220d8",
-    "lineCount": 40,
-    "checkedAt": "2026-11-10"
+    "hash": "8dcaa95b3f717c02",
+    "lineCount": 32,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frogvienna.at/": {
     "hash": "f4c6a397ee71f3bd",
@@ -405,59 +425,59 @@
     "checkedAt": "2026-11-10"
   },
   "https://www.frontiersin.org/research-topics/76429/innovative-applications-of-gamification-in-computational-psychiatry": {
-    "hash": "1e02dd29b6f6c012",
-    "lineCount": 13,
-    "checkedAt": "2026-11-10"
+    "hash": "3741c738e6b59a83",
+    "lineCount": 15,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/81234/human-ai-interaction-and-gamification-in-intelligent-learning-environments": {
-    "hash": "c3e27bc04514a27e",
+    "hash": "486b298c28f87250",
     "lineCount": 15,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/81383/evaluating-exergames-impacts-on-physical-health-and-activity-levels-volii": {
-    "hash": "c8512fb43cade56d",
-    "lineCount": 13,
-    "checkedAt": "2026-11-10"
+    "hash": "27c1345e9e312d1e",
+    "lineCount": 15,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/82099/video-games-as-cultural-knowledge-intermediality-transmedia-remediation-and-ludonarrative-agency": {
-    "hash": "d6c4bf27b10f7471",
-    "lineCount": 17,
-    "checkedAt": "2026-11-10"
+    "hash": "aa7691730b28884d",
+    "lineCount": 20,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/82806/in-the-shadow-of-neurodevelopmental-processes-and-media-digitalism-impacts-the-evolution-of-play-from-unoccupied-play-to-game-design": {
-    "hash": "315449ad8e7066cd",
+    "hash": "0fc02934bf11b69c",
     "lineCount": 15,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/83158/video-games-for-impact-design-projects-that-can-change-the-way-we-think-volume-ii": {
-    "hash": "ba17cb3926f8fcc9",
-    "lineCount": 13,
-    "checkedAt": "2026-11-10"
+    "hash": "11abb5779a61e46b",
+    "lineCount": 14,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/83564/gamified-virtual-reality-training-treating-and-feeling---the-fun-functional-and-human-factors": {
-    "hash": "ade06852d9a64d0d",
-    "lineCount": 14,
-    "checkedAt": "2026-11-10"
+    "hash": "0ab25bf3153e8594",
+    "lineCount": 17,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/83734/collaborative-xr-serious-games-for-cultural-heritage-interpretation-and-learning": {
-    "hash": "3b29f9e636da876d",
+    "hash": "37743509fa485de6",
     "lineCount": 13,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/84772/engineering-esports-excellence-data-ai-and-high-performance-human-computer-interaction-in-gaming": {
-    "hash": "bb22fcba5445a5ce",
-    "lineCount": 15,
-    "checkedAt": "2026-11-10"
+    "hash": "0eb296e2f45b1f37",
+    "lineCount": 17,
+    "checkedAt": "2026-12-01"
   },
   "https://www.frontiersin.org/research-topics/86310/digital-innovation-and-gamification-in-language-learning-emerging-technologies-pedagogies-and-learner-experiences": {
-    "hash": "4770f09de5d6436e",
+    "hash": "b09afa6ff3f3470b",
     "lineCount": 13,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://www.gameamusementsociety.org/": {
-    "hash": "3d3d6349f806ff1d",
-    "lineCount": 18,
-    "checkedAt": "2026-11-10"
+    "hash": "8e8e271adbcb20ea",
+    "lineCount": 26,
+    "checkedAt": "2026-12-01"
   },
   "https://www.gameamusementsociety.org/html/GameHistory_14.html": {
     "hash": "bfa9dcd980c5c127",
@@ -480,14 +500,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://www.ijesports.org/": {
-    "hash": "a3879dfef49afc74",
+    "hash": "bb31b1eb5cfd3173",
     "lineCount": 21,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-01"
   },
   "https://www.intellectbooks.com/journal-of-gaming-virtual-worlds": {
-    "hash": "3cf4df6ec0bbb9e8",
-    "lineCount": 50,
-    "checkedAt": "2026-11-10"
+    "hash": "db48ba2405ed688d",
+    "lineCount": 45,
+    "checkedAt": "2026-12-01"
   },
   "https://www.ipsj.or.jp/journal/cfp/26-T.html": {
     "hash": "a0f3404a04637ccd",
@@ -510,14 +530,14 @@
     "checkedAt": "2026-11-10"
   },
   "https://www.nature.com/collections/jghgbcffjc": {
-    "hash": "ef8ea29f5e342427",
-    "lineCount": 1,
-    "checkedAt": "2026-11-10"
+    "hash": "665f8a4ed076c71b",
+    "lineCount": 13,
+    "checkedAt": "2026-12-01"
   },
   "https://www.rcgs.jp/?p=3533": {
-    "hash": "77b1bd451faa249b",
-    "lineCount": 191,
-    "checkedAt": "2026-11-10"
+    "hash": "30a519a55b106229",
+    "lineCount": 192,
+    "checkedAt": "2026-12-01"
   },
   "https://www.sbgames.org/": {
     "hash": "2e736c19d9412375",
@@ -535,8 +555,8 @@
     "checkedAt": "2026-11-10"
   },
   "https://www4.uib.no/en/research/research-centres/center-for-digital-narrative/events/cfp-nordic-digra-2027-game-culture-narratives": {
-    "hash": "9559f9909998cb07",
-    "lineCount": 16,
-    "checkedAt": "2026-11-10"
+    "hash": "cd964300c840438b",
+    "lineCount": 18,
+    "checkedAt": "2026-12-01"
   }
 }
