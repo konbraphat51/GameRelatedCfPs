@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2027-01-01",
   "venues": [
     {
       "nameJa": null,
@@ -250,22 +250,34 @@
       "trackName": "Games, Play, and Digital Humanities: Designing for Culture, Meaning, and Society (SIG GAME)",
       "fields": ["gamification", "social-science", "game-studies"],
       "url": "https://amcis2027.aisconferences.org/",
-      "cfpUrl": "https://amcis2027.aisconferences.org/track-descriptions/",
+      "cfpUrl": "https://amcis2027.aisconferences.org/submissions/call-for-papers/",
       "eventStart": "2027-07-28",
       "eventEnd": "2027-07-30",
       "eventDateText": "28–30 July 2027",
       "location": "São Paulo, Brazil (Mackenzie Presbyterian University)",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "AMCIS 2025: completed research papers due 2025-02-28 (5 PM ET); AMCIS 2024: 2024-03-01. Submissions for 2027 open in early January 2027.",
-      "pastPatternJa": "AMCIS 2025: 完成論文締切 2025-02-28（米東部時間17時）、AMCIS 2024: 2024-03-01。2027年版の投稿受付は2027年1月上旬開始予定。",
-      "notesEn": "SIG GAME track confirmed on the official track list (chair: Abhishek Behl). Paper deadlines not yet posted ('check back soon'). Conference theme: Digital Humanities.",
-      "notesJa": "公式トラック一覧でSIG GAMEトラック（チェア: Abhishek Behl）を確認。論文締切は未掲載。全体テーマは Digital Humanities。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Full research and ERF papers",
+          "date": "2027-03-01",
+          "note": "17:00 BRT (UTC-3)"
+        },
+        {
+          "label": "TREO, panel, PDS and workshop submissions",
+          "date": "2027-05-07",
+          "note": "17:00 BRT (UTC-3)"
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "SIG GAME track confirmed on the official track list (chair: Abhishek Behl). Manuscript submissions open in early January 2027. Conference theme: Digital Humanities.",
+      "notesJa": "公式トラック一覧でSIG GAMEトラック（チェア: Abhishek Behl）を確認。論文投稿受付は2027年1月上旬開始。全体テーマは Digital Humanities。",
       "sources": [
         "https://amcis2027.aisconferences.org/",
         "https://amcis2027.aisconferences.org/track-descriptions/",
-        "https://aisnet.org/news/691251/AMCIS-2025-Call-for-Papers.htm"
+        "https://aisnet.org/news/691251/AMCIS-2025-Call-for-Papers.htm",
+        "https://amcis2027.aisconferences.org/submissions/call-for-papers/"
       ]
     },
     {
@@ -355,6 +367,38 @@
         "https://artsit.eai-conferences.org/2026/",
         "https://www.egdf.eu/eai-artsit-2026-december-2-4-slovakia-submissions-open/"
       ]
+    },
+    {
+      "id": "behavsci-mdpi-gamified-education",
+      "acronym": "Behav Sci (MDPI) SI: Gamified Education",
+      "nameEn": "Behavioral Sciences — Special Issue: Play, Learn, Adapt: The Evolution of Flexible and Gamified Education",
+      "nameJa": null,
+      "organizer": "MDPI",
+      "region": "international",
+      "venueType": "journal",
+      "gameScope": "track",
+      "trackName": "Play, Learn, Adapt: The Evolution of Flexible and Gamified Education",
+      "fields": ["education", "gamification", "social-science"],
+      "url": "https://www.mdpi.com/journal/behavsci/special_issues/CC162G12I6",
+      "cfpUrl": "https://www.mdpi.com/journal/behavsci/special_issues/CC162G12I6",
+      "eventStart": null,
+      "eventEnd": null,
+      "eventDateText": null,
+      "location": null,
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special issue manuscripts",
+          "date": "2027-06-30",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Primarily welcomes empirical research. Open-access (article processing charge).",
+      "notesJa": "実証研究を主に募集。OA誌(掲載料あり)。",
+      "sources": ["https://www.mdpi.com/journal/behavsci/special_issues/CC162G12I6"]
     },
     {
       "id": "bgsc-2027",
@@ -484,8 +528,8 @@
       "deadlines": [],
       "pastPatternEn": null,
       "pastPatternJa": null,
-      "notesEn": "Open access with no APC or submission fees. Historical and systematic research on board games. Annual volume; Vol. 19 published Dec 2025. Rejection rate 40%.",
-      "notesJa": "OA、APC・投稿料なし。ボードゲームの歴史的・体系的研究。年1巻（19巻は2025年12月刊行）。",
+      "notesEn": "Open access with no APC or submission fees. Historical and systematic research on board games. Annual volume; Vol. 20 published Dec 2026. Rejection rate 40%.",
+      "notesJa": "OA、APC・投稿料なし。ボードゲームの歴史的・体系的研究。年1巻（20巻は2026年12月刊行）。",
       "sources": ["https://reference-global.com/journal/BGS"]
     },
     {
@@ -552,8 +596,8 @@
       "deadlines": [
         {
           "label": "Proposals (papers, panels, workshops)",
-          "date": "2026-12-21",
-          "note": null
+          "date": "2027-01-01",
+          "note": "Extended from 2026-12-21"
         }
       ],
       "pastPatternEn": null,
@@ -577,24 +621,31 @@
       "gameScope": "whole",
       "trackName": null,
       "fields": ["hci", "game-studies", "design-art", "social-science"],
-      "url": "https://chiplay.acm.org/",
-      "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": null,
-      "location": null,
+      "url": "https://chiplay.acm.org/2027/",
+      "cfpUrl": "https://chiplay.acm.org/2027/",
+      "eventStart": "2027-10-03",
+      "eventEnd": "2027-10-06",
+      "eventDateText": "3–6 October 2027",
+      "location": "Montreal, Canada",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "2026: full papers due 2026-02-18 (AoE); conference held 2026-11-02 to 11-05 in York, UK",
-      "pastPatternJa": "2026年版: フルペーパー締切 2026-02-18 (AoE)、会期 2026-11-02〜11-05 (英国ヨーク)",
-      "notesEn": "Annual series. As of 2026-10-19 the steering committee site only shows a 'Calls for Hosting CHI PLAY 2027 and Beyond' page; no 2027 host, dates or CfP announced (chiplay.acm.org/2027/ returns 404). Full papers are published in PACM HCI (CHI PLAY issue).",
-      "notesJa": "毎年開催。2026-10-19時点で運営委員会サイトには「CHI PLAY 2027以降の開催地募集」ページのみがあり、2027年の開催地・日程・CfPは未発表 (chiplay.acm.org/2027/ は404)。フルペーパーはPACM HCI (CHI PLAY号) に掲載。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Full papers",
+          "date": "2027-02-17",
+          "note": "AoE"
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Held at Concordia University. Work-in-progress call is still TBD. Full papers are published in PACM HCI (CHI PLAY issue).",
+      "notesJa": "会場はコンコルディア大学。Work in Progressの募集は未定 (TBD)。フルペーパーはPACM HCI (CHI PLAY号) に掲載。",
       "sources": [
         "https://chiplay.acm.org/2026/",
         "https://chiplay.acm.org/2026/full-papers/",
         "https://chiplay.acm.org/sc/chi-play-series/",
-        "https://chiplay.acm.org/sc/calls-for-hosting-chi-play/"
+        "https://chiplay.acm.org/sc/calls-for-hosting-chi-play/",
+        "https://chiplay.acm.org/2027/"
       ]
     },
     {
@@ -622,6 +673,38 @@
       "notesEn": "Described as annual, alternating Beijing/Hangzhou; aimed at graduate students and young faculty. 2026/2027 editions not verified.",
       "notesJa": "北京と杭州で交互に毎年開催とされる。大学院生・若手教員向け。2026/2027年版は未確認。",
       "sources": ["https://aniwow.cuc.edu.cn/en_aniwow/2025/0908/c13939a261265/page.htm"]
+    },
+    {
+      "id": "computers-mdpi-ai-gamification-hcc",
+      "acronym": "Computers (MDPI) SI: AI and Gamification",
+      "nameEn": "Computers — Special Issue: AI and Gamification in Human-Centered Computing",
+      "nameJa": null,
+      "organizer": "MDPI",
+      "region": "international",
+      "venueType": "journal",
+      "gameScope": "track",
+      "trackName": "AI and Gamification in Human-Centered Computing",
+      "fields": ["gamification", "hci", "ai"],
+      "url": "https://www.mdpi.com/journal/computers/special_issues/O44IDRIX36",
+      "cfpUrl": "https://www.mdpi.com/journal/computers/special_issues/O44IDRIX36",
+      "eventStart": null,
+      "eventEnd": null,
+      "eventDateText": null,
+      "location": null,
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special issue manuscripts",
+          "date": "2027-12-31",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Submissions need substantial AI and gamification components. Open access, APC 1800 CHF.",
+      "notesJa": "AIとゲーミフィケーションの両要素が必須。OA誌、掲載料1800 CHF。",
+      "sources": ["https://www.mdpi.com/journal/computers/special_issues/O44IDRIX36"]
     },
     {
       "id": "computers-mdpi-beyond-play",
@@ -740,24 +823,36 @@
       "gameScope": "whole",
       "trackName": null,
       "fields": ["game-studies", "social-science", "design-art"],
-      "url": "https://digra.org/conferences/",
-      "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": null,
-      "location": null,
+      "url": "https://digraconference2027.com/",
+      "cfpUrl": "https://easychair.org/cfp/DiGRA2027",
+      "eventStart": "2027-08-30",
+      "eventEnd": "2027-09-03",
+      "eventDateText": "30 August – 3 September 2027",
+      "location": "Wellington, New Zealand",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "2026 (Maynooth, 14-18 Jun 2026): full papers & abstracts due 2025-12-01 (extended to 2025-12-08 AoE); ECR showcase 2026-01-15; workshop proposals 2026-02-15. CfP announced 2025-10-01.",
-      "pastPatternJa": "2026年版（メイヌース, 2026-06-14〜18）: フルペーパー・アブストラクト締切 2025-12-01（2025-12-08 AoEに延長）、ECRショーケース 2026-01-15、ワークショップ提案 2026-02-15。CfP公開は2025-10-01。",
-      "notesEn": "DiGRA issued a call for 2027 hosts (proposals due 2025-12-01), but as of 2026-10-19 no 2027 host, location or dates are announced on digra.org. A separate call for DiGRA 2028 hosts was posted 2026-09-10.",
-      "notesJa": "DiGRAは2027年開催校を公募（提案締切 2025-12-01）したが、2026-10-19時点でdigra.orgに2027年の開催地・日程の発表なし。2028年開催校の公募は2026-09-10に掲載。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Full papers and extended abstracts",
+          "date": "2027-01-29",
+          "note": "AoE"
+        },
+        {
+          "label": "PhD consortium, ECR showcase, posters, workshops and exhibitions",
+          "date": "2027-03-16",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Theme: 'Roots and Routes: Place, Belonging, and Game Worlds'. Hosted by Massey University.",
+      "notesJa": "テーマは「Roots and Routes: Place, Belonging, and Game Worlds」。主催校はマッセイ大学。",
       "sources": [
         "https://digra.org/call-for-digra-2027-conference-hosts/",
         "https://digra.org/category/association-news/",
         "https://digra.org/conferences/",
-        "https://digraconference2026.com/important-dates"
+        "https://digraconference2026.com/important-dates",
+        "https://easychair.org/cfp/DiGRA2027"
       ]
     },
     {
@@ -1018,6 +1113,38 @@
       "sources": ["https://link.springer.com/collections/jfhdfagdgh"]
     },
     {
+      "id": "dutch-digra-2027",
+      "acronym": "Dutch DiGRA 2027",
+      "nameEn": "Dutch DiGRA Symposium 2027",
+      "nameJa": null,
+      "organizer": "Dutch DiGRA / Leiden University",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies", "design-art"],
+      "url": "https://www.universiteitleiden.nl/en/events/2027/01/dutch-digra-2027",
+      "cfpUrl": "https://www.universiteitleiden.nl/en/events/2027/01/dutch-digra-2027",
+      "eventStart": "2027-03-25",
+      "eventEnd": "2027-03-25",
+      "eventDateText": null,
+      "location": "Leiden, Netherlands",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Talk, demo and panel abstracts",
+          "date": "2027-02-05",
+          "note": "Extended from 6 Dec 2026."
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "No conference fee and no published proceedings.",
+      "notesJa": "参加費無料、予稿集の刊行なし。",
+      "sources": ["https://www.universiteitleiden.nl/en/events/2027/01/dutch-digra-2027"]
+    },
+    {
       "id": "ec-2027",
       "acronym": "EC2027",
       "nameEn": "Entertainment Computing Symposium 2027",
@@ -1151,6 +1278,38 @@
       "sources": ["https://www.mdpi.com/journal/education/special_issues/4U82CW7UC5"]
     },
     {
+      "id": "edsci-mdpi-gamified-learning-ai",
+      "acronym": "Educ Sci (MDPI) SI: Gamified Learning with AI",
+      "nameEn": "Education Sciences — Special Issue: Beyond Points and Badges: Critical and Generative Directions in Gamified Learning with AI",
+      "nameJa": null,
+      "organizer": "MDPI",
+      "region": "international",
+      "venueType": "journal",
+      "gameScope": "track",
+      "trackName": "Beyond Points and Badges: Critical and Generative Directions in Gamified Learning with AI",
+      "fields": ["education", "gamification"],
+      "url": "https://www.mdpi.com/journal/education/special_issues/4PKI96V1AL",
+      "cfpUrl": "https://www.mdpi.com/journal/education/special_issues/4PKI96V1AL",
+      "eventStart": null,
+      "eventEnd": null,
+      "eventDateText": null,
+      "location": null,
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special issue manuscripts",
+          "date": "2027-10-31",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Open-access (article processing charge).",
+      "notesJa": "OA誌(掲載料あり)。",
+      "sources": ["https://www.mdpi.com/journal/education/special_issues/4PKI96V1AL"]
+    },
+    {
       "id": "edsci-mdpi-learning-through-play-ai",
       "acronym": "Educ Sci (MDPI) SI: Learning Through Play in the Age of AI",
       "nameEn": "Education Sciences — Special Issue: Learning Through Play in the Age of AI: Gamification, Digital Games, and Personalized Learning",
@@ -1181,6 +1340,73 @@
       "notesEn": "Guest editor: Merav Hayak. MDPI special issue, gold OA with APC; the journal is Scopus-indexed. Papers are published continuously after acceptance.",
       "notesJa": "AI時代の遊びを通じた学び特集。締切は2026/12/31。MDPIの特集号（OA・APCあり）。",
       "sources": ["https://www.mdpi.com/journal/education/special_issues/68088WBN95"]
+    },
+    {
+      "id": "edsci-mdpi-reenvisioning-games-gamified",
+      "acronym": "Educ Sci (MDPI) SI: Games and Gamified Experiences",
+      "nameEn": "Education Sciences — Special Issue: Re-Envisioning Learning: How Might We Design Games and Gamified Experiences for Education?",
+      "nameJa": null,
+      "organizer": "MDPI",
+      "region": "international",
+      "venueType": "journal",
+      "gameScope": "track",
+      "trackName": "Re-Envisioning Learning: How Might We Design Games and Gamified Experiences for Education?",
+      "fields": ["education", "gamification", "serious-games"],
+      "url": "https://www.mdpi.com/journal/education/special_issues/2KNJN70OGN",
+      "cfpUrl": "https://www.mdpi.com/journal/education/special_issues/2KNJN70OGN",
+      "eventStart": null,
+      "eventEnd": null,
+      "eventDateText": null,
+      "location": null,
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special issue manuscripts",
+          "date": "2027-03-31",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Open-access (article processing charge).",
+      "notesJa": "OA誌(掲載料あり)。",
+      "sources": ["https://www.mdpi.com/journal/education/special_issues/2KNJN70OGN"]
+    },
+    {
+      "id": "ehgs",
+      "acronym": "EHGS",
+      "nameEn": "European Historical Game Studies",
+      "nameJa": null,
+      "organizer": "University of Gdansk",
+      "region": "international",
+      "venueType": "journal",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies", "analog"],
+      "url": "https://czasopisma.bg.ug.edu.pl/index.php/EHGS/about",
+      "cfpUrl": "https://czasopisma.bg.ug.edu.pl/index.php/EHGS/announcement/view/121",
+      "eventStart": null,
+      "eventEnd": null,
+      "eventDateText": null,
+      "location": null,
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Special issue: Exploring Kingdom Come: Deliverance (manuscripts)",
+          "date": "2027-01-01",
+          "note": "EHGS 2(1)/2027."
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Open-access, peer-reviewed journal on digital and non-digital games engaging with European histories and heritage.",
+      "notesJa": "欧州の歴史・文化遺産を扱うデジタル・非デジタルゲームを対象とする査読付きOA誌。",
+      "sources": [
+        "https://czasopisma.bg.ug.edu.pl/index.php/EHGS/announcement/view/121",
+        "https://call-for-papers.sas.upenn.edu/node/106224"
+      ]
     },
     {
       "id": "eludamos",
@@ -1536,8 +1762,8 @@
       "deadlines": [
         {
           "label": "Manuscript",
-          "date": "2026-12-20",
-          "note": null
+          "date": "2027-02-05",
+          "note": "Extended"
         }
       ],
       "pastPatternEn": null,
@@ -1561,17 +1787,17 @@
       "fields": ["game-studies", "social-science", "education"],
       "url": "https://www.frogvienna.at/",
       "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": "TBA (recent editions in autumn, Vienna)",
+      "eventStart": "2027-10-22",
+      "eventEnd": "2027-10-24",
+      "eventDateText": "22–24 October 2027",
       "location": "Vienna, Austria",
       "rollingSubmission": false,
       "cfpPublished": false,
       "deadlines": [],
       "pastPatternEn": "2026 (20th edition, Belvedere 21, Vienna, 20–22 Nov 2026, theme 'Playing Art'): abstracts due 2026-09-15, notification end Sep/early Oct.",
       "pastPatternJa": "2026年版（第20回、ウィーン Belvedere 21、2026年11月20〜22日、テーマ「Playing Art」）: アブストラクト締切 2026-09-15、通知は9月末〜10月初旬。",
-      "notesEn": "Interdisciplinary game studies conference; call for abstracts (200–350 words), free participation. No 2027 info yet.",
-      "notesJa": "学際的なゲーム研究会議。アブストラクト（200〜350語）募集、参加無料。2027年情報は未発表。",
+      "notesEn": "Interdisciplinary game studies conference; call for abstracts (200–350 words), free participation. 2027 dates announced; no call yet.",
+      "notesJa": "学際的なゲーム研究会議。アブストラクト（200〜350語）募集、参加無料。2027年の日程は発表済み、募集は未公開。",
       "sources": [
         "https://www.frogvienna.at/",
         "https://www.frogvienna.at/call-for-abstracts-2026/"
@@ -2131,8 +2357,8 @@
       "deadlines": [
         {
           "label": "Main conference papers",
-          "date": "2026-12-15",
-          "note": null
+          "date": "2027-01-06",
+          "note": "Extended from 2026-12-15"
         }
       ],
       "pastPatternEn": null,
@@ -2169,6 +2395,38 @@
       "notesEn": null,
       "notesJa": null,
       "sources": ["https://www.gi-ipsj.org/gpw/2026/", "https://www.gi-ipsj.org/main.html"]
+    },
+    {
+      "id": "hap-2027",
+      "acronym": "HAP'27",
+      "nameEn": "Humanities at Play: 1st International Conference on Video Games and the Humanities",
+      "nameJa": null,
+      "organizer": "Quest: Humanities at Play research hub, University of Lisbon",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies"],
+      "url": "https://questhumanitiesatplay.hcommons.org/hap27/",
+      "cfpUrl": "https://easychair.org/cfp/hap27",
+      "eventStart": "2027-11-17",
+      "eventEnd": "2027-11-18",
+      "eventDateText": null,
+      "location": "Lisbon, Portugal",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts (300 words)",
+          "date": "2027-03-31",
+          "note": "EasyChair also shows a later submission date of 31 Jul 2027; the call text asks for proposals by 31 Mar."
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Presentations in English or Portuguese.",
+      "notesJa": "発表言語は英語またはポルトガル語。",
+      "sources": ["https://easychair.org/cfp/hap27"]
     },
     {
       "id": "hcii-hci-games-2027",
@@ -2298,10 +2556,10 @@
       "fields": ["graphics", "engineering"],
       "url": "https://i3dsymposium.org/2027/",
       "cfpUrl": "https://i3dsymposium.org/2027/cfp.html",
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": "May 2027 (TBC)",
-      "location": null,
+      "eventStart": "2027-05-24",
+      "eventEnd": "2027-05-26",
+      "eventDateText": "24–26 May 2027",
+      "location": "Philadelphia, PA, USA",
       "rollingSubmission": false,
       "cfpPublished": true,
       "deadlines": [
@@ -2313,8 +2571,8 @@
       ],
       "pastPatternEn": null,
       "pastPatternJa": null,
-      "notesEn": "Papers published in PACMCGIT; poster submissions to open later. Dates/venue of symposium still TBC.",
-      "notesJa": "論文はPACMCGITに掲載。ポスター募集は後日開始。会期・会場は未確定(TBC)。",
+      "notesEn": "Papers published in PACMCGIT; venue: Cesium.",
+      "notesJa": "論文はPACMCGITに掲載。会場はCesium。",
       "sources": [
         "https://i3dsymposium.org/2026/",
         "https://i3dsymposium.org/2027/",
@@ -2720,8 +2978,8 @@
       ],
       "pastPatternEn": null,
       "pastPatternJa": null,
-      "notesEn": "Impact Factor 3.0. Double-anonymous review since Jan 2025. Submit via ScholarOne (mc.manuscriptcentral.com/tg-ieee). Extended versions of top IEEE CoG papers are invited.",
-      "notesJa": "IF 3.0。2025年からダブルブラインド査読。随時投稿可。特集号が2件募集中。",
+      "notesEn": "Impact Factor 3.0. Double-anonymous review since Jan 2025. Submit via ScholarOne (mc.manuscriptcentral.com/tg-ieee). Extended versions of top IEEE CoG papers are invited. One special issue (Open Game Data) is still open.",
+      "notesJa": "IF 3.0。2025年からダブルブラインド査読。随時投稿可。募集中の特集号は1件（Open Game Data）。",
       "sources": [
         "https://transactions.games/",
         "https://transactions.games/special-issue/special-issue-on-responsible-and-human-centered-ai-in-games-from-autonomy-to-accountability",
@@ -3042,18 +3300,29 @@
       "trackName": null,
       "fields": ["ai", "analog"],
       "url": "https://www.gi-ipsj.org/main.html",
-      "cfpUrl": null,
+      "cfpUrl": "https://www.gi-ipsj.org/main.html",
       "eventStart": "2027-02-28",
       "eventEnd": "2027-03-01",
       "eventDateText": "60th meeting: 2027-02-28 to 03-01 (Tamagawa University). Further 2027 meetings not yet announced.",
       "location": "Tamagawa University, Tokyo, Japan (60th meeting)",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "About 3 meetings/yr + GPW. FY2025-26: 57th 2026-03-02/03 (app 01-23, paper 02-06); 58th 2026-05-15/16 with TCGA, Taipei (app 03-31, paper 04-20); 59th 2026-09-03 with FIT (app 07-20, paper 08-10). 60th: app 'early Jan 2027 (planned)', paper 'mid Feb 2027 (planned)'.",
-      "pastPatternJa": "年3回程度＋GPW。第57回 2026-03-02/03（申込01-23・原稿02-06）、第58回 2026-05-15/16 TCGA併設・台北（申込03-31・原稿04-20）、第59回 2026-09-03 FIT併催（申込07-20・原稿08-10）。第60回は申込「2027年1月上旬（予定）」、原稿「2月中旬（予定）」。",
-      "notesEn": "60th meeting dates/venue are listed on the SIG schedule but exact deadlines are only tentative. Game AI Tournament 2027 planned 2027-03-02/03 at UEC (tournament, not a CfP).",
-      "notesJa": "第60回の日程・会場は研究会サイトに掲載済みだが締切は予定のみ。ゲームAIトーナメント2027は2027-03-02/03 電気通信大学（予定）。",
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Presentation application (60th meeting)",
+          "date": "2027-01-12",
+          "note": null
+        },
+        {
+          "label": "Manuscripts (60th meeting)",
+          "date": "2027-02-02",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Deadlines are for the 60th meeting. Game AI Tournament 2027 planned 2027-03-02/03 at UEC (tournament, not a CfP).",
+      "notesJa": "締切は第60回研究会のもの。ゲームAIトーナメント2027は2027-03-02/03 電気通信大学（予定）。",
       "sources": ["https://www.gi-ipsj.org/main.html"]
     },
     {
@@ -3153,8 +3422,8 @@
       "deadlines": [],
       "pastPatternEn": null,
       "pastPatternJa": null,
-      "notesEn": "Published twice a year; peer-reviewed papers (original, short report, review) accepted at any time. First author must be a JASAG member (or have applied) with dues paid. Submit by e-mail to the journal committee.",
-      "notesJa": "年2回発行。審査付論文(原著・短報・総説)を随時受付。筆頭著者は会員(投稿時は入会申請中も可)で当該年度会費納入済みであること。メールで投稿。",
+      "notesEn": "Published twice a year; peer-reviewed papers (original, short report, review) accepted at any time. The first author, or a separate corresponding author who is a non-student regular member, must be a JASAG member with dues paid (rules effective 1 Jan 2027). Submit by e-mail.",
+      "notesJa": "年2回発行。審査付論文(原著・短報・総説)を随時受付。筆頭著者が会員、または別に立てる責任著者が正会員(学生会員を除く)で、年会費納入済みであること(2027年1月1日施行の規程)。メールで投稿。",
       "sources": [
         "https://jasag.org/journal/journal-instruction",
         "https://jasag.org/journal/submit"
@@ -3269,8 +3538,8 @@
       ],
       "pastPatternEn": "General submissions are paused and the portal reopens at the end of 2026. Usual issue deadlines: Issue 1 on 31 Aug, Issue 2 on 31 Dec, Issue 3 on 30 Apr.",
       "pastPatternJa": "一般投稿は停止中で、2026年末に再開予定。通常の締切は第1号8月31日、第2号12月31日、第3号4月30日。",
-      "notesEn": "Indexed in Scopus and ESCI. Three issues per year.",
-      "notesJa": "Scopus・ESCI収録。年3号。特集号「Motherplay」（母親業と遊び）を募集中、締切2026年12月31日、2027年夏刊行。",
+      "notesEn": "Indexed in Scopus and ESCI. Three issues per year. The 'Motherplay' special issue call closed on 31 Dec 2026.",
+      "notesJa": "Scopus・ESCI収録。年3号。特集号「Motherplay」（母親業と遊び）の募集は2026年12月31日に締切。",
       "sources": ["https://www.intellectbooks.com/journal-of-gaming-virtual-worlds"]
     },
     {
@@ -3344,7 +3613,7 @@
       "region": "domestic",
       "venueType": "conference",
       "gameScope": "track",
-      "trackName": "Special Track on game AI (TBD; JSAI2026 had OS-21 \"AI for Digital Games\")",
+      "trackName": "Special Track STH32 \"AI for Digital Games\" (デジタルゲームの人工知能)",
       "fields": ["ai"],
       "url": "https://conf.ai-gakkai.or.jp/jsai2027/",
       "cfpUrl": "https://conf.ai-gakkai.or.jp/jsai2027/cfp/",
@@ -3371,15 +3640,16 @@
           "note": "14:00 JST"
         }
       ],
-      "pastPatternEn": "JSAI2026 had organized session OS-21 'AI for Digital Games' (デジタルゲームの人工知能).",
-      "pastPatternJa": "JSAI2026ではOS-21「デジタルゲームの人工知能」が開催された。",
-      "notesEn": "From 2027, organized sessions are replaced by Special Tracks (proposals due 2026-11-24, accepted tracks announced mid-December). Whether a game-AI track will exist is not yet known; game papers can still go to general sessions.",
-      "notesJa": "2027年からOSはスペシャルトラックに再編（提案締切 2026-11-24、12月中旬採否）。ゲームAI関連トラックの有無は未定。",
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "From 2027, organized sessions are replaced by Special Tracks. The game-AI track is STH32; game papers can also go to general sessions.",
+      "notesJa": "2027年からOSはスペシャルトラックに再編。ゲームAI関連はSTH32「デジタルゲームの人工知能」。一般発表への投稿も可能。",
       "sources": [
         "https://conf.ai-gakkai.or.jp/jsai2027/",
         "https://conf.ai-gakkai.or.jp/jsai2027/cfp/",
         "https://conf.ai-gakkai.or.jp/jsai2027/cfst/",
-        "https://conf.ai-gakkai.or.jp/jsai2026/os/"
+        "https://conf.ai-gakkai.or.jp/jsai2026/os/",
+        "https://conf.ai-gakkai.or.jp/jsai2027/st/"
       ]
     },
     {
@@ -3474,6 +3744,40 @@
       "sources": ["http://www.kcgs.or.kr/", "https://kgnews.co.kr/news/article.html?no=898568"]
     },
     {
+      "id": "lived-experience-games-2027",
+      "acronym": "LE Games 2027",
+      "nameEn": "Lived Experience Games Symposium",
+      "nameJa": null,
+      "organizer": "King's College London / Abertay University",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies", "design-art", "narrative"],
+      "url": "https://www.kcl.ac.uk/call-for-papers-symposium-and-special-issue-on-lived-experience-games",
+      "cfpUrl": "https://www.kcl.ac.uk/call-for-papers-symposium-and-special-issue-on-lived-experience-games",
+      "eventStart": "2027-03-03",
+      "eventEnd": "2027-03-03",
+      "eventDateText": null,
+      "location": "London, United Kingdom",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts (250 words)",
+          "date": "2027-01-18",
+          "note": "17:00 GMT."
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "One-day in-person symposium with blind peer review.",
+      "notesJa": "1日間の対面シンポジウム。ブラインド査読あり。",
+      "sources": [
+        "https://www.kcl.ac.uk/call-for-papers-symposium-and-special-issue-on-lived-experience-games"
+      ]
+    },
+    {
       "id": "loading-cgsa",
       "acronym": "Loading",
       "nameEn": "Loading: The Journal of the Canadian Game Studies Association",
@@ -3541,6 +3845,38 @@
         "https://www.ludomusicology.org/",
         "https://www.ludomusicology.org/2025/11/16/ludo2026-call-for-papers/"
       ]
+    },
+    {
+      "id": "maps-mechanics-mobilities-2027",
+      "acronym": "Maps, Mechanics and Mobilities 2027",
+      "nameEn": "Maps, Mechanics and Mobilities: Landscape & the Geographic Imagination in Video Games",
+      "nameJa": null,
+      "organizer": "Newcastle University",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies"],
+      "url": "https://call-for-papers.sas.upenn.edu/node/109448",
+      "cfpUrl": "https://call-for-papers.sas.upenn.edu/node/109448",
+      "eventStart": "2027-05-27",
+      "eventEnd": "2027-05-28",
+      "eventDateText": null,
+      "location": "Newcastle upon Tyne, United Kingdom",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts (300 words)",
+          "date": "2026-11-30",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "In-person only.",
+      "notesJa": "対面開催のみ。",
+      "sources": ["https://call-for-papers.sas.upenn.edu/node/109448"]
     },
     {
       "id": "mig-2027",
@@ -3680,7 +4016,7 @@
       "cfpUrl": null,
       "eventStart": null,
       "eventEnd": null,
-      "eventDateText": "Typically late November (not yet announced)",
+      "eventDateText": "November or December 2027 (dates not yet announced)",
       "location": null,
       "rollingSubmission": false,
       "cfpPublished": false,
@@ -3705,20 +4041,46 @@
       "gameScope": "track",
       "trackName": "Topic: Video Game",
       "fields": ["graphics", "design-art"],
-      "url": "https://www.art-science.org/nicograph/",
-      "cfpUrl": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "eventDateText": "Typically June (not yet announced)",
-      "location": null,
+      "url": "https://www.art-science.org/nicograph/nicoint2027/",
+      "cfpUrl": "https://www.art-science.org/nicograph/nicoint2027/",
+      "eventStart": "2027-06-11",
+      "eventEnd": "2027-06-13",
+      "eventDateText": "11–13 June 2027",
+      "location": "Iizuka, Japan",
       "rollingSubmission": false,
-      "cfpPublished": false,
-      "deadlines": [],
-      "pastPatternEn": "NICOInt 2026 (2026-06-19 to 21, IPUT Nagoya): abstract 2026-01-28; paper 2026-02-04; notification 2026-03-19; camera-ready 2026-04-20; poster 2026-04-06.",
-      "pastPatternJa": "NICOInt 2026（2026-06-19〜21・名古屋国際工科専門職大学）: アブストラクト 2026-01-28、論文 2026-02-04、通知 2026-03-19、カメラレディ 2026-04-20、ポスター 2026-04-06。",
-      "notesEn": "International (English) conference held in Japan; 'Video Game' listed among topics.",
-      "notesJa": "日本開催の国際会議（英語）。トピックに「Video Game」を含む。",
-      "sources": ["https://www.art-science.org/nicograph/", "https://easychair.org/cfp/NICOInt2026"]
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Journal track papers",
+          "date": "2027-01-20",
+          "note": "23:59 GMT"
+        },
+        {
+          "label": "Conference track abstracts (full/short)",
+          "date": "2027-01-27",
+          "note": "23:59 GMT"
+        },
+        {
+          "label": "Conference track papers (full/short)",
+          "date": "2027-02-03",
+          "note": "23:59 GMT"
+        },
+        {
+          "label": "Posters",
+          "date": "2027-03-29",
+          "note": "23:59 GMT"
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "International (English) conference held at Kyushu Institute of Technology; 'Video Game' listed among topics. Journal track runs as the co-located IWSA 2027 workshop.",
+      "notesJa": "九州工業大学で開催される国際会議（英語）。トピックに「Video Game」を含む。Journal trackは併催ワークショップIWSA 2027として実施。",
+      "sources": [
+        "https://www.art-science.org/nicograph/",
+        "https://easychair.org/cfp/NICOInt2026",
+        "https://www.art-science.org/nicograph/nicoint2027/",
+        "https://www.art-science.org/nicograph/nicoint2027-workshop/"
+      ]
     },
     {
       "id": "nordic-digra-2027",
@@ -3748,8 +4110,8 @@
       ],
       "pastPatternEn": "Nordic DiGRA 2025 (Turku, 26-28 May 2025): submissions due 2025-01-10.",
       "pastPatternJa": "Nordic DiGRA 2025（トゥルク, 2025-05-26〜28）: 投稿締切 2025-01-10。",
-      "notesEn": "Full papers 5,000-7,000 words; extended abstracts and workshop proposals 500-1,000 words. Full papers go to the DiGRA Digital Library. Submission system details 'to be announced soon'. Biennial series.",
-      "notesJa": "フルペーパー5,000〜7,000語、拡張アブストラクト・ワークショップ提案500〜1,000語。フルペーパーはDiGRA Digital Libraryに収録。投稿方法の詳細は後日発表。隔年開催。",
+      "notesEn": "Full papers 5,000-7,000 words; extended abstracts and workshop proposals 500-1,000 words. Full papers go to the DiGRA Digital Library. Submit via EasyChair. Biennial series.",
+      "notesJa": "フルペーパー5,000〜7,000語、拡張アブストラクト・ワークショップ提案500〜1,000語。フルペーパーはDiGRA Digital Libraryに収録。投稿はEasyChair。隔年開催。",
       "sources": [
         "https://www4.uib.no/en/research/research-centres/center-for-digital-narrative/events/cfp-nordic-digra-2027-game-culture-narratives",
         "https://digra.org/nordic-digra-2025/"
@@ -3777,14 +4139,14 @@
       "deadlines": [
         {
           "label": "Submission",
-          "date": "2027-01-21",
-          "note": null
+          "date": "2027-04-30",
+          "note": "Extended"
         }
       ],
       "pastPatternEn": null,
       "pastPatternJa": null,
-      "notesEn": "BMC collection, gold OA with APC. It covers gaming as a risk factor for diet and metabolism and also as a platform for nutrition education and behaviour change.",
-      "notesJa": "ビデオゲームと栄養・代謝健康のコレクション。締切は2027/1/21。OA（APCあり）。",
+      "notesEn": "BMC collection, gold OA with APC. It covers gaming as a risk factor for diet and metabolism and also as a platform for nutrition education and behaviour change. Deadline extended to 30 April 2027.",
+      "notesJa": "ビデオゲームと栄養・代謝健康のコレクション。締切は2027/4/30（延長）。OA（APCあり）。",
       "sources": [
         "https://link.springer.com/collections/ijhbadafij",
         "https://nutritionandmetabolism.biomedcentral.com/articles/collections"
@@ -4069,6 +4431,40 @@
       ]
     },
     {
+      "id": "spielerfahrung-2027",
+      "acronym": "Spielerfahrung 2027",
+      "nameEn": "Spielerfahrung: Student Conference on Game Studies",
+      "nameJa": null,
+      "organizer": "Ludobande network / University of Innsbruck Game Studies research group",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies"],
+      "url": "https://www.uibk.ac.at/de/projects/gamestudies/veranstaltungen/tagung-spielerfahrung/",
+      "cfpUrl": "https://www.uibk.ac.at/de/projects/gamestudies/veranstaltungen/tagung-spielerfahrung/",
+      "eventStart": "2027-03-11",
+      "eventEnd": "2027-03-14",
+      "eventDateText": null,
+      "location": "Innsbruck, Austria",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts (300 words)",
+          "date": "2026-09-01",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": "Conference for bachelor's, master's and doctoral students (call in German).",
+      "notesJa": "学部生・大学院生向けの研究会議(募集はドイツ語)。",
+      "sources": [
+        "https://www.uibk.ac.at/de/projects/gamestudies/veranstaltungen/tagung-spielerfahrung/"
+      ]
+    },
+    {
       "id": "srep-game-based-learning",
       "acronym": "Sci Rep SI: Game-Based Learning",
       "nameEn": "Scientific Reports — Special Issue: Game-based learning and education",
@@ -4099,6 +4495,38 @@
       "notesEn": "Guest editors: Damon Daylamani-Zad, Roberto Dillon, Murat Ekici, Carina S. González. Guest-edited collection, gold OA with APC.",
       "notesJa": "Scientific Reportsのゲーム型学習コレクション。締切は2026/10/31。OA（APCあり）。",
       "sources": ["https://www.nature.com/collections/jghgbcffjc"]
+    },
+    {
+      "id": "svi-2027",
+      "acronym": "SVI 2027",
+      "nameEn": "Games and Communities - Players, Fans, Gamers: Sixth International Video Games Studies Conference",
+      "nameJa": null,
+      "organizer": "University of Zadar",
+      "region": "international",
+      "venueType": "conference",
+      "gameScope": "whole",
+      "trackName": null,
+      "fields": ["game-studies", "social-science"],
+      "url": "https://call-for-papers.sas.upenn.edu/node/108686",
+      "cfpUrl": "https://call-for-papers.sas.upenn.edu/node/108686",
+      "eventStart": "2027-04-08",
+      "eventEnd": "2027-04-09",
+      "eventDateText": null,
+      "location": "Zadar, Croatia",
+      "rollingSubmission": false,
+      "cfpPublished": true,
+      "deadlines": [
+        {
+          "label": "Abstracts (300 words)",
+          "date": "2026-12-01",
+          "note": null
+        }
+      ],
+      "pastPatternEn": null,
+      "pastPatternJa": null,
+      "notesEn": null,
+      "notesJa": null,
+      "sources": ["https://call-for-papers.sas.upenn.edu/node/108686"]
     },
     {
       "id": "swpaca-2027-game-studies",

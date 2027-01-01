@@ -197,6 +197,12 @@
       "venueType": "journal",
       "reason": "Its 2027 special issues are about game theory",
       "recheck": false
+    },
+    {
+      "name": "GAMETEST (ICST workshop on game testing)",
+      "venueType": "conference",
+      "reason": "Small co-located workshop; not significant enough to list on its own",
+      "recheck": true
     }
   ]
 }
